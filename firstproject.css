@@ -5,8 +5,28 @@ height:100vh;
 align-items: center;
 margin:0;
 font-family: 'Courier New', Courier, monospace;
+    background-image:url(/LearningBirdTamil-cover.png);
+    background-repeat:no-repeat;
+    background-position:center;
+    background-attachment:fixed;
+    background-size:cover;
 }
-.pass-container{
+
+.header{
+    justify-content:flex-start;
+    background-color: black;
+    opacity:0.4;
+    border:5px;
+    border-color:aquamarine;
+    border-radius:5px;
+    border-style:inset;
+}
+
+.pagebackgroundcover{
+    opacity: 0.5;
+}
+
+.password-container{
     background: lightgreen;
     width:500px;
     padding:20px;
@@ -37,8 +57,8 @@ margin:10px;
     curser:pointer;
     opacity: 0.5;
 }
-.fa-copy:hover{
-    opacity: 0.1;
+.copy:hover{
+    opacity: 0.5;
 }
 .btn{
     background:orange;

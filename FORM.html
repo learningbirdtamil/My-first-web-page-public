@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Form Page</title>
+<meta charset="utf-8">
+<meta name="author" content="LearnningBirdTamil">
+<meta name="description" content="Sample Form page for LearningBirdTamil">
+<meta name="keywords" content="sample,form,learningbirdtamil">
+<meta name="viewport" content="width=device-width ,initial-scale=1.0">
+<meta http-equiv="refresh" content="500">
+<Link rel="icon" type="image/png" href="/Images/LearningBirdTamil-favicon.png">
+    <link rel="stylesheet" href="/FORM.css">
+</head>
+
+<body class="pagebackgroundcover">
+<h1 style:color="skyblue">FORM Page LearningBirdTamil</h1>
+<div class="form">
+<form action="index.php" method="post" enctype="multipart/foirm-data">
+    <label for="username">Username:</label>
+    <input type="text" id="username" placeholder="thalapathyvijay" minlength="6" maxlength="25" required/><br>
+
+    <label for="password">Password:</label>
+    <input typr="password" id="password" minlength="8" amxlength="16" required/><br>
+
+    <label for="email">EMAIL:</label>
+    <input type="email" id="email" placeholder="cmooffice@gmail.com"><br>
+
+    <label for="phone">Mobile Number:</label>
+    <input type="tele" id="phone" placeholder="1234567890" minlength="10" maxlength="10" pattern="[0-9]"><br>
+
+    <label for="bday">DOB:</label>
+    <input type="date" id="bday"><br>
+
+    <label for="quantity">Quantity:</label>
+    <input type="number" id="quantity" min="1" max="99" value="1"><br>
+
+    <label for="male">MALE</label>
+    <input type="radio" id="male" value="male" name="gender">
+
+    <label for="female">FEMALE</label>
+    <input type="radio" id="female" value="female" name="gender">
+
+    <label for="other">OTHER</label>
+    <input type="radio" id="other" value="other" name="gender">
+    <br>
+    <label for="payment">Payment</label>
+    <select>
+        <option value="debit card">DebitCard</option>
+        <option value="upi">UPI</option>
+    </select><br>
+
+    <label for="subscribe">Subscribe:</label>
+    <input type="checkbox" id="subscribe"><br>
+
+    <label for="comment">Comments:</label>
+    <textarea id="comment" rows="3" column="25" maxlength="25" placeholder="Give Your Feedback"></textarea><br>
+
+    <label for="file">File</label>
+    <input type="file" id="file" accept="image/png , image/jpg"><br>
+
+    <input type="Reset"><br>
+    <input type="Submit">
+
+
+</form>
+
+</div>
+
+</body>
+</html>
